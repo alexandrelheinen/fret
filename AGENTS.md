@@ -1,6 +1,6 @@
 # AGENTS.md
 
-This file provides guidance to AI coding agents (Antigravity, Gemini, Claude, Cursor, and other agents) when working with code in this repository.
+This file provides guidance to AI coding agents (Codex, Grok Build, and other agents) when working with code in this repository.
 
 @.guidelines/workflow/sdd.md
 @.guidelines/workflow/integration.md
@@ -11,6 +11,8 @@ This file provides guidance to AI coding agents (Antigravity, Gemini, Claude, Cu
 @.guidelines/languages/cpp.md
 @.guidelines/languages/cmake.md
 @.guidelines/languages/sh.md
+@.guidelines/domains/simulation.md
+@.guidelines/skills/AGENTS.md
 
 For FRET's own project context, ecosystem, quality gates, and merge
 policy, read [CONTRIBUTING.md](CONTRIBUTING.md). For FRET-specific coding
