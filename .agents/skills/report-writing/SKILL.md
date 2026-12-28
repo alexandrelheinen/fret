@@ -68,6 +68,8 @@ Estimate tier from **four inputs**:
 
 Templates per tier: [references/report-template.md](references/report-template.md)
 
+Shared tier definitions: [.guidelines/skills/blocks/evidence-tiers.md](../../../.guidelines/skills/blocks/evidence-tiers.md).
+
 ---
 
 ## Step 1 — Separate timeline from analysis (T2+)
@@ -196,7 +198,7 @@ Load only when needed:
 
 ## Maintainer: PR-open automation (optional)
 
-Skills are discovered from `.cursor/skills/`; GitHub does **not** auto-run them.
+Skills are discovered from `.agents/skills/`; GitHub does **not** auto-run them.
 
 To enforce on every PR:
 
@@ -211,10 +213,10 @@ Or invoke manually: `/report-writing` or `@report-writing` in Agent chat.
 
 | Action | How |
 | --- | --- |
-| **Edit** | Change `.cursor/skills/report-writing/SKILL.md`; keep `name` = folder name |
+| **Edit** | Change `.agents/skills/report-writing/SKILL.md`; keep `name` = folder name |
 | **Scaffold new skill** | Agent chat → `/create-skill` |
-| **Manual layout** | `.cursor/skills/<name>/SKILL.md` + optional `scripts/`, `references/`, `assets/` |
-| **Also loaded from** | `.agents/skills/` (same layout), `~/.cursor/skills/` (global) |
+| **Manual layout** | `.agents/skills/<name>/SKILL.md` + optional `scripts/`, `references/`, `assets/` |
+| **Also loaded from** | `.cursor/skills/` (same layout), `~/.cursor/skills/` (global) |
 | **Force manual only** | `disable-model-invocation: true` in frontmatter |
 
 Docs: [cursor.com/docs/skills](https://cursor.com/docs/skills)
