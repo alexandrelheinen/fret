@@ -48,9 +48,13 @@ def pad_mid_ik(
         mj.mj_forward(model, data)
 
     def midpoint() -> npt.NDArray[np.float64]:
-        return 0.5 * (
-            np.asarray(data.geom_xpos[pad_right], dtype=np.float64)
-            + np.asarray(data.geom_xpos[pad_left], dtype=np.float64)
+        return np.asarray(
+            0.5
+            * (
+                np.asarray(data.geom_xpos[pad_right], dtype=np.float64)
+                + np.asarray(data.geom_xpos[pad_left], dtype=np.float64)
+            ),
+            dtype=np.float64,
         )
 
     def cost(q: npt.NDArray[np.floating[Any]]) -> float:

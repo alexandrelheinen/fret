@@ -81,9 +81,13 @@ def pad_midpoint(
     pad_left_id: int,
 ) -> npt.NDArray[np.float64]:
     """World-frame midpoint between injected finger pads."""
-    return 0.5 * (
-        np.asarray(data.geom_xpos[pad_right_id], dtype=np.float64)
-        + np.asarray(data.geom_xpos[pad_left_id], dtype=np.float64)
+    return np.asarray(
+        0.5
+        * (
+            np.asarray(data.geom_xpos[pad_right_id], dtype=np.float64)
+            + np.asarray(data.geom_xpos[pad_left_id], dtype=np.float64)
+        ),
+        dtype=np.float64,
     )
 
 
